@@ -1,0 +1,94 @@
+/* frontend/src/css/LeaveForm.css */
+
+.leave-form {
+  width: 100%;
+  max-width: 600px;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.leave-form h3 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 0.5rem;
+}
+
+/* We reuse .form-group from AuthForm.css, but add a row helper */
+.form-group-row {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+}
+
+.form-group-row > .form-group {
+  width: 100%; /* Make them share the space */
+}
+
+/* Re-using from AuthForm.css */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: 600;
+  color: #555;
+}
+
+.form-group input[type="date"],
+.form-group select,
+.form-group textarea {
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* We can reuse our auth-button and message styles! */
+/* No need to copy them here, as long as we import them */
+/*
+  Oh, wait. We aren't importing AuthForm.css.
+  Let's add those styles back.
+*/
+
+.auth-button {
+  padding: 0.85rem;
+  border: none;
+  border-radius: 4px;
+  background-color: #007bff;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.auth-button:hover {
+  background-color: #0056b3;
+}
+
+.message {
+  text-align: center;
+  padding: 0.5rem;
+  border-radius: 4px;
+  color: #d8000c; /* Default error color */
+  background-color: #ffcccc;
+}
+
+.message:not(:empty):not(:containing("failed")) {
+  color: #0d6a0f;
+  background-color: #c9f5c9;
+}

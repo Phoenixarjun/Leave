@@ -1,0 +1,9 @@
+# Python virtual environment
+backend/venv/
+
+# Node.js dependencies
+frontend/node_modules/
+
+
+# Environment variables
+backend/.env
